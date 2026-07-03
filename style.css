@@ -1,0 +1,107 @@
+body {
+  font-family: Arial;
+  background: #f5f7fb;
+  margin: 0;
+  color: #222;
+}
+
+/* 헤더 */
+header {
+  background: linear-gradient(135deg, #4a90e2, #6aa9ff);
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+/* 버튼 영역 */
+.animal-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 20px;
+}
+
+.animal-tabs button {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 20px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.animal-tabs button:hover {
+  background: #4a90e2;
+  color: white;
+}
+
+/* 품종 버튼 */
+#breed-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  padding: 10px;
+}
+
+#breed-list button {
+  padding: 10px 15px;
+  border-radius: 12px;
+  border: none;
+  background: #e9eef7;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+#breed-list button:hover {
+  background: #4a90e2;
+  color: white;
+}
+
+/* 상세 카드 */
+#detail-box {
+  max-width: 600px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+#detail-box h2 {
+  margin-top: 0;
+}
+.animal-img {
+  width: 100%;
+  max-width: 300px;
+  border-radius: 12px;
+  margin-bottom: 10px;
+}
+.intro{
+    max-width:900px;
+    margin:30px auto;
+    padding:25px;
+    background:white;
+    border-radius:15px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+    line-height:1.8;
+}
+
+.intro h2{
+    color:#4a90e2;
+    margin-top:0;
+}
+
+.intro p{
+    font-size:16px;
+}
+
+.notice{
+    margin-top:15px;
+    padding:10px;
+    background:#eef6ff;
+    border-left:5px solid #4a90e2;
+    border-radius:8px;
+    font-weight:500;
+}
